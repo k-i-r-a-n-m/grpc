@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package calculator;
+
+// Request message
+message AddRequest {
+  int32 a = 1;
+  int32 b = 2;
+}
+
+// Response message
+message AddResponse {
+  int32 result = 1;
+}
+
+// Service definition
+service Calculator {
+  rpc Add(AddRequest) returns (AddResponse);
+}
